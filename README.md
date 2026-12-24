@@ -1,9 +1,11 @@
-# B2B Customer Segmentation ⭐ Bintang 5 — Slate Corporate
+# B2B Customer Segmentation
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.58-red)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.9-orange)
 ![Theme](https://img.shields.io/badge/Theme-Slate%20Corporate-fb7185)
+
+> **Data contoh.** Semua klien dibuat oleh skrip di folder `data/`. Tidak ada data perusahaan asli.
 
 ## 📌 Deskripsi
 AI-powered **K-Means clustering** untuk segmentasi klien B2B dan optimasi customer
@@ -54,5 +56,5 @@ streamlit run app.py
 - **Lost**: kampanye win-back atau lepas dengan biaya rendah
 
 ## 👤 Author
-[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit) — Founder & CEO @AVA.Group
+[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit)
 [GitHub](https://github.com/qurrrrsebastian-prog)
