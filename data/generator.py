@@ -5,7 +5,7 @@ import random
 import pandas as pd
 
 def generate_customers(n: int = 200) -> pd.DataFrame:
-    """Generate B2B customer records for RKARI-like service business."""
+    """Generate B2B customer records for a sample service business."""
     try:
         random.seed(42)
         industries = ["Property", "Retail", "Manufacturing", "Hospital", "Office Building", "Hotel"]
